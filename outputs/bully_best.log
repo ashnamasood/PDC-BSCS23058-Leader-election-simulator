@@ -1,0 +1,34 @@
+Bully | Best-Case Initiator (Node 9)
+Leader: Node 9
+Messages: 8
+Hops: 1
+Simulated Time: 1.493s
+
+Node 9 receives start signal
+Node 9 declares itself leader
+Node 9 -> Node 1 | COORDINATOR | hop=1
+Node 9 -> Node 2 | COORDINATOR | hop=1
+Node 1 learns leader is Node 9
+Node 1 acknowledges leader Node 9
+Node 9 -> Node 3 | COORDINATOR | hop=1
+Node 2 learns leader is Node 9
+Node 2 acknowledges leader Node 9
+Node 9 -> Node 4 | COORDINATOR | hop=1
+Node 3 learns leader is Node 9
+Node 3 acknowledges leader Node 9
+Node 9 -> Node 5 | COORDINATOR | hop=1
+Node 4 learns leader is Node 9
+Node 4 acknowledges leader Node 9
+Node 9 -> Node 6 | COORDINATOR | hop=1
+Node 5 learns leader is Node 9
+Node 5 acknowledges leader Node 9
+Node 9 -> Node 7 | COORDINATOR | hop=1
+Node 6 learns leader is Node 9
+Node 6 acknowledges leader Node 9
+Node 9 -> Node 8 | COORDINATOR | hop=1
+Node 7 learns leader is Node 9
+Node 7 acknowledges leader Node 9
+Leader Node 9 is finalized
+Node 9 acknowledges leader Node 9
+Node 8 learns leader is Node 9
+Node 8 acknowledges leader Node 9

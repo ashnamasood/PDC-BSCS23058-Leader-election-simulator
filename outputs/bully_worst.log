@@ -1,0 +1,186 @@
+Bully | Worst-Case Initiator (Node 1)
+Leader: Node 9
+Messages: 80
+Hops: 3
+Simulated Time: 1.965s
+
+Node 1 receives start signal
+Node 1 -> Node 2 | ELECTION | hop=1
+Node 1 -> Node 3 | ELECTION | hop=1
+Node 2 receives ELECTION from Node 1
+Node 2 -> Node 1 | OK | hop=2
+Node 1 -> Node 4 | ELECTION | hop=1
+Node 3 receives ELECTION from Node 1
+Node 3 -> Node 1 | OK | hop=2
+Node 2 -> Node 3 | ELECTION | hop=2
+Node 2 -> Node 4 | ELECTION | hop=2
+Node 1 -> Node 5 | ELECTION | hop=1
+Node 3 -> Node 4 | ELECTION | hop=2
+Node 4 receives ELECTION from Node 1
+Node 4 -> Node 1 | OK | hop=2
+Node 1 -> Node 6 | ELECTION | hop=1
+Node 5 receives ELECTION from Node 1
+Node 5 -> Node 1 | OK | hop=2
+Node 2 -> Node 5 | ELECTION | hop=2
+Node 3 -> Node 5 | ELECTION | hop=2
+Node 4 -> Node 5 | ELECTION | hop=2
+Node 1 -> Node 7 | ELECTION | hop=1
+Node 5 -> Node 6 | ELECTION | hop=2
+Node 6 receives ELECTION from Node 1
+Node 6 -> Node 1 | OK | hop=2
+Node 3 -> Node 6 | ELECTION | hop=2
+Node 2 -> Node 6 | ELECTION | hop=2
+Node 4 -> Node 6 | ELECTION | hop=2
+Node 5 -> Node 7 | ELECTION | hop=2
+Node 6 -> Node 7 | ELECTION | hop=2
+Node 2 -> Node 7 | ELECTION | hop=2
+Node 1 -> Node 8 | ELECTION | hop=1
+Node 7 receives ELECTION from Node 1
+Node 7 -> Node 1 | OK | hop=2
+Node 3 -> Node 7 | ELECTION | hop=2
+Node 4 -> Node 7 | ELECTION | hop=2
+Node 5 -> Node 8 | ELECTION | hop=2
+Node 6 -> Node 8 | ELECTION | hop=2
+Node 1 -> Node 9 | ELECTION | hop=1
+Node 3 -> Node 8 | ELECTION | hop=2
+Node 2 -> Node 8 | ELECTION | hop=2
+Node 7 -> Node 8 | ELECTION | hop=2
+Node 4 -> Node 8 | ELECTION | hop=2
+Node 8 receives ELECTION from Node 1
+Node 8 -> Node 1 | OK | hop=2
+Node 3 -> Node 9 | ELECTION | hop=2
+Node 7 -> Node 9 | ELECTION | hop=2
+Node 5 -> Node 9 | ELECTION | hop=2
+Node 1 receives OK from Node 2
+Node 6 -> Node 9 | ELECTION | hop=2
+Node 4 -> Node 9 | ELECTION | hop=2
+Node 1 receives OK from Node 3
+Node 1 receives OK from Node 4
+Node 1 receives OK from Node 5
+Node 1 receives OK from Node 6
+Node 1 receives OK from Node 7
+Node 9 receives ELECTION from Node 1
+Node 9 -> Node 1 | OK | hop=2
+Node 2 -> Node 9 | ELECTION | hop=2
+Node 8 -> Node 9 | ELECTION | hop=2
+Node 1 receives OK from Node 8
+Node 3 receives ELECTION from Node 2
+Node 3 -> Node 2 | OK | hop=3
+Node 7 receives ELECTION from Node 6
+Node 7 -> Node 6 | OK | hop=3
+Node 4 receives ELECTION from Node 2
+Node 5 receives ELECTION from Node 3
+Node 6 receives ELECTION from Node 5
+Node 4 -> Node 2 | OK | hop=3
+Node 5 -> Node 3 | OK | hop=3
+Node 6 -> Node 5 | OK | hop=3
+Node 8 receives ELECTION from Node 4
+Node 9 receives ELECTION from Node 3
+Node 8 -> Node 4 | OK | hop=3
+Node 9 -> Node 3 | OK | hop=3
+Node 1 receives OK from Node 9
+Node 2 receives OK from Node 3
+Node 4 receives ELECTION from Node 3
+Node 4 -> Node 3 | OK | hop=3
+Node 2 receives OK from Node 4
+Node 7 receives ELECTION from Node 5
+Node 7 -> Node 5 | OK | hop=3
+Node 5 receives ELECTION from Node 4
+Node 5 -> Node 4 | OK | hop=3
+Node 9 receives ELECTION from Node 2
+Node 3 receives OK from Node 5
+Node 9 -> Node 2 | OK | hop=3
+Node 6 receives ELECTION from Node 2
+Node 6 -> Node 2 | OK | hop=3
+Node 3 receives OK from Node 9
+Node 8 receives ELECTION from Node 7
+Node 8 -> Node 7 | OK | hop=3
+Node 4 receives OK from Node 8
+Node 3 receives OK from Node 4
+Node 7 receives ELECTION from Node 2
+Node 7 -> Node 2 | OK | hop=3
+Node 9 receives ELECTION from Node 7
+Node 9 -> Node 7 | OK | hop=3
+Node 8 receives ELECTION from Node 3
+Node 2 receives OK from Node 9
+Node 8 -> Node 3 | OK | hop=3
+Node 5 receives ELECTION from Node 2
+Node 5 -> Node 2 | OK | hop=3
+Node 4 receives OK from Node 5
+Node 6 receives ELECTION from Node 3
+Node 6 -> Node 3 | OK | hop=3
+Node 2 receives OK from Node 6
+Node 2 receives OK from Node 5
+Node 5 receives OK from Node 6
+Node 5 receives OK from Node 7
+Node 8 receives ELECTION from Node 5
+Node 7 receives ELECTION from Node 3
+Node 2 receives OK from Node 7
+Node 3 receives OK from Node 8
+Node 8 -> Node 5 | OK | hop=3
+Node 9 receives ELECTION from Node 6
+Node 7 -> Node 3 | OK | hop=3
+Node 9 -> Node 6 | OK | hop=3
+Node 6 receives ELECTION from Node 4
+Node 6 -> Node 4 | OK | hop=3
+Node 3 receives OK from Node 6
+Node 6 receives OK from Node 7
+Node 7 receives ELECTION from Node 4
+Node 8 receives ELECTION from Node 6
+Node 9 receives ELECTION from Node 4
+Node 5 receives OK from Node 8
+Node 3 receives OK from Node 7
+Node 4 receives OK from Node 6
+Node 7 -> Node 4 | OK | hop=3
+Node 6 receives OK from Node 9
+Node 8 -> Node 6 | OK | hop=3
+Node 9 -> Node 4 | OK | hop=3
+Node 4 receives OK from Node 7
+Node 7 receives OK from Node 8
+Node 7 receives OK from Node 9
+Node 9 receives ELECTION from Node 5
+Node 8 receives ELECTION from Node 2
+Node 9 -> Node 5 | OK | hop=3
+Node 4 receives OK from Node 9
+Node 8 -> Node 2 | OK | hop=3
+Node 6 receives OK from Node 8
+Node 9 receives ELECTION from Node 8
+Node 9 -> Node 8 | OK | hop=3
+Node 5 receives OK from Node 9
+Node 2 receives OK from Node 8
+Node 8 receives OK from Node 9
+Node 9 declares itself leader
+Node 9 -> Node 1 | COORDINATOR | hop=1
+Leader Node 1 is finalized
+Node 1 acknowledges leader Node 1
+Node 9 -> Node 2 | COORDINATOR | hop=1
+Node 1 learns leader is Node 9
+Node 1 acknowledges leader Node 9
+Node 9 -> Node 3 | COORDINATOR | hop=1
+Node 2 learns leader is Node 9
+Node 2 acknowledges leader Node 9
+Node 9 -> Node 4 | COORDINATOR | hop=1
+Node 3 learns leader is Node 9
+Node 3 acknowledges leader Node 9
+Node 9 -> Node 5 | COORDINATOR | hop=1
+Node 4 learns leader is Node 9
+Node 4 acknowledges leader Node 9
+Node 9 -> Node 6 | COORDINATOR | hop=1
+Node 5 learns leader is Node 9
+Node 5 acknowledges leader Node 9
+Leader Node 7 is finalized
+Node 7 acknowledges leader Node 7
+Leader Node 6 is finalized
+Node 6 acknowledges leader Node 6
+Node 9 -> Node 7 | COORDINATOR | hop=1
+Node 6 learns leader is Node 9
+Node 6 acknowledges leader Node 9
+Node 9 -> Node 8 | COORDINATOR | hop=1
+Node 7 learns leader is Node 9
+Node 7 acknowledges leader Node 9
+Leader Node 8 is finalized
+Node 8 acknowledges leader Node 8
+Leader Node 9 is finalized
+Node 9 acknowledges leader Node 9
+Node 8 learns leader is Node 9
+Node 8 acknowledges leader Node 9

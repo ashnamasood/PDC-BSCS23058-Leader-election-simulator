@@ -1,0 +1,53 @@
+Ring | Best-Case Initiator (Node 9)
+Leader: Node 9
+Messages: 18
+Hops: 9
+Simulated Time: 0.947s
+
+Node 9 starts ring election
+Node 9 -> Node 1 | RING_ELECTION | hop=1
+Node 1 receives ring token [9, 1]
+Node 1 -> Node 2 | RING_ELECTION | hop=2
+Node 2 receives ring token [9, 1, 2]
+Node 2 -> Node 3 | RING_ELECTION | hop=3
+Node 3 receives ring token [9, 1, 2, 3]
+Node 3 -> Node 4 | RING_ELECTION | hop=4
+Node 4 receives ring token [9, 1, 2, 3, 4]
+Node 4 -> Node 5 | RING_ELECTION | hop=5
+Node 5 receives ring token [9, 1, 2, 3, 4, 5]
+Node 5 -> Node 6 | RING_ELECTION | hop=6
+Node 6 receives ring token [9, 1, 2, 3, 4, 5, 6]
+Node 6 -> Node 7 | RING_ELECTION | hop=7
+Node 7 receives ring token [9, 1, 2, 3, 4, 5, 6, 7]
+Node 7 -> Node 8 | RING_ELECTION | hop=8
+Node 8 receives ring token [9, 1, 2, 3, 4, 5, 6, 7, 8]
+Node 8 -> Node 9 | RING_ELECTION | hop=9
+Node 9 receives ring token [9, 1, 2, 3, 4, 5, 6, 7, 8]
+Node 9 determines leader Node 9
+Leader Node 9 is finalized
+Node 9 acknowledges leader Node 9
+Node 9 -> Node 1 | LEADER | hop=1
+Node 1 learns ring leader is Node 9
+Node 1 acknowledges leader Node 9
+Node 1 -> Node 2 | LEADER | hop=2
+Node 2 learns ring leader is Node 9
+Node 2 acknowledges leader Node 9
+Node 2 -> Node 3 | LEADER | hop=3
+Node 3 learns ring leader is Node 9
+Node 3 acknowledges leader Node 9
+Node 3 -> Node 4 | LEADER | hop=4
+Node 4 learns ring leader is Node 9
+Node 4 acknowledges leader Node 9
+Node 4 -> Node 5 | LEADER | hop=5
+Node 5 learns ring leader is Node 9
+Node 5 acknowledges leader Node 9
+Node 5 -> Node 6 | LEADER | hop=6
+Node 6 learns ring leader is Node 9
+Node 6 acknowledges leader Node 9
+Node 6 -> Node 7 | LEADER | hop=7
+Node 7 learns ring leader is Node 9
+Node 7 acknowledges leader Node 9
+Node 7 -> Node 8 | LEADER | hop=8
+Node 8 learns ring leader is Node 9
+Node 8 acknowledges leader Node 9
+Node 8 -> Node 9 | LEADER | hop=9
